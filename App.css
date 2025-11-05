@@ -1,0 +1,104 @@
+/* === LOGIN PAGE STYLES === */
+
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+  background: linear-gradient(135deg, #f9f9ff 0%, #f0e8ff 100%);
+  font-family: "Poppins", sans-serif;
+}
+
+.project-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #4a3aff;
+  margin-bottom: 6px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tagline {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.login-card {
+  background: #fff;
+  padding: 30px;
+  width: 380px;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h2 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.login-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 15px;
+  transition: border 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #4a3aff;
+  box-shadow: 0 0 0 2px rgba(74, 58, 255, 0.2);
+}
+
+.login-card button {
+  width: 100%;
+  background: #4a3aff;
+  color: white;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-card button:hover {
+  background: #3726c9;
+}
+
+.switch-text {
+  margin-top: 15px;
+  color: #444;
+  font-size: 14px;
+}
+
+.switch-text button {
+  color: #4a3aff;
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.switch-text button:hover {
+  text-decoration: underline;
+}

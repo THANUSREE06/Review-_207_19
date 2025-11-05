@@ -1,0 +1,153 @@
+/* ===== LOGIN PAGE (DESKTOP VIEW) ===== */
+
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #f5f3ff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==== LEFT SIDE ==== */
+.login-left {
+  flex: 1.2;
+  background: linear-gradient(145deg, #ede7ff, #dcd0ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px;
+  color: #2b1e9a;
+}
+
+.project-heading {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.gallery-image {
+  width: 70%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
+}
+
+.gallery-image:hover {
+  transform: scale(1.05);
+}
+
+/* ==== RIGHT SIDE ==== */
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 40px;
+  width: 380px;
+  border-radius: 20px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h2 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.login-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 15px;
+  transition: border 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #4a3aff;
+  box-shadow: 0 0 0 2px rgba(74, 58, 255, 0.2);
+}
+
+.login-card button {
+  width: 100%;
+  background: #4a3aff;
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-card button:hover {
+  background: #3726c9;
+}
+
+.switch-text {
+  margin-top: 15px;
+  color: #444;
+  font-size: 14px;
+}
+
+.switch-text button {
+  color: #4a3aff;
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.switch-text button:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE VIEW (MOBILE) ===== */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .login-left {
+    padding: 30px 20px;
+  }
+
+  .gallery-image {
+    width: 85%;
+  }
+
+  .login-card {
+    margin: 20px auto;
+    width: 90%;
+  }
+}
